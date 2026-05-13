@@ -2,9 +2,9 @@ import { motion } from 'framer-motion'
 import { Github, Linkedin, Mail, Heart } from 'lucide-react'
 
 // TODO: Replace with your actual info
-const GITHUB_URL = 'https://github.com/yourusername'
-const LINKEDIN_URL = 'https://linkedin.com/in/yourusername'
-const EMAIL = 'yourname@gmail.com'
+const GITHUB_URL = 'https://github.com/tilakmahata1'
+const LINKEDIN_URL = 'https://www.linkedin.com/in/tilak-mahata-395716252/'
+const EMAIL = 'mahatatluck@gmail.com'
 
 const NAV_LINKS = [
   { label: 'About', href: '#about' },

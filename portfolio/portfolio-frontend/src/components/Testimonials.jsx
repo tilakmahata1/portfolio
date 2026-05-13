@@ -6,19 +6,19 @@ import { ChevronLeft, ChevronRight, Quote } from 'lucide-react'
 // TODO: Replace all testimonials with real ones from your clients/colleagues
 const testimonials = [
   {
-    name: 'Client Name',         // TODO: Replace
-    role: 'CEO, Some Company',   // TODO: Replace
+    name: 'Rohit Thapa',         // TODO: Replace
+    role: 'CEO, Primeroot educations consultancy',   // TODO: Replace
     avatar: 'CN',
     text: 'Working with this developer was a fantastic experience. They delivered the project on time with exceptional attention to detail. The website looks stunning and performs flawlessly on all devices.',
   },
   {
-    name: 'Another Client',      // TODO: Replace
+    name: 'Uttam bhujel',      // TODO: Replace
     role: 'Startup Founder',     // TODO: Replace
     avatar: 'AC',
     text: 'Incredibly talented and professional. They understood our vision immediately and translated it into a beautiful, functional product. Highly recommend for any web development needs.',
   },
   {
-    name: 'Colleague Name',      // TODO: Replace
+    name: 'Shisher Bhandari',      // TODO: Replace
     role: 'Senior Developer',    // TODO: Replace
     avatar: 'CN',
     text: 'A great developer to collaborate with — clean code, strong communication, and always delivers. They brought creative ideas to the table that significantly improved our project.',

@@ -7,7 +7,7 @@ import { submitContact } from '../api/api'
 // TODO: Replace with your actual contact info
 const CONTACT_EMAIL = 'mahatatluck@gmail.com'
 const GITHUB_URL = 'https://github.com/tilakmahata1'
-const LINKEDIN_URL = 'https://linkedin.com/in/yourusername'
+const LINKEDIN_URL = 'https://www.linkedin.com/in/tilak-mahata-395716252/'
 
 const INITIAL_FORM = { name: '', email: '', subject: '', message: '' }
 
@@ -139,7 +139,7 @@ export default function Contact() {
                 <Github size={18} className="text-text-secondary flex-shrink-0" />
                 <div>
                   <p className="text-xs text-text-muted">GitHub</p>
-                  <p className="text-sm text-text-primary group-hover:text-accent-cyan transition-colors">github.com/yourusername</p>
+                  <p className="text-sm text-text-primary group-hover:text-accent-cyan transition-colors">github.com/tilakmahata1</p>
                 </div>
               </a>
               <a
@@ -149,7 +149,7 @@ export default function Contact() {
                 <Linkedin size={18} className="text-accent-blue flex-shrink-0" />
                 <div>
                   <p className="text-xs text-text-muted">LinkedIn</p>
-                  <p className="text-sm text-text-primary group-hover:text-accent-cyan transition-colors">linkedin.com/in/yourusername</p>
+                  <p className="text-sm text-text-primary group-hover:text-accent-cyan transition-colors">linkedin.com/in/tilak-mahata-395716252</p>
                 </div>
               </a>
             </div>

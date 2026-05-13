@@ -3,10 +3,11 @@ import { motion } from 'framer-motion'
 import { TypeAnimation } from 'react-type-animation'
 import { Github, Linkedin, Download, ArrowDown } from 'lucide-react'
 
+
 // TODO: Replace with your actual social links and resume URL
-const GITHUB_URL = 'https://github.com/yourusername'
-const LINKEDIN_URL = 'https://linkedin.com/in/yourusername'
-const RESUME_URL = '/resume.pdf' // Place your resume PDF in the public/ folder
+const GITHUB_URL = 'https://github.com/tilakmahata1'
+const LINKEDIN_URL = 'https://www.linkedin.com/in/tilak-mahata-395716252/'
+const RESUME_URL = '/tilak resume.pdf' // Place your resume PDF in the public/ folder
 
 export default function Hero() {
   const canvasRef = useRef(null)
@@ -122,8 +123,8 @@ export default function Hero() {
           className="font-display font-extrabold text-5xl md:text-7xl lg:text-8xl tracking-tight leading-none mb-4"
         >
           {/* TODO: Replace with your actual name */}
-          <span className="text-text-primary">Your</span>{' '}
-          <span className="gradient-text">Name</span>
+          <span className="text-text-primary">TILAK</span>{' '}
+          <span className="gradient-text">MAHATA</span>
         </motion.h1>
 
         {/* Typewriter roles */}
@@ -140,7 +141,7 @@ export default function Hero() {
               'Web Designer', 2000,
               'React Developer', 2000,
               'Django Developer', 2000,
-              'UI/UX Enthusiast', 2000,
+              
             ]}
             wrapper="span"
             repeat={Infinity}
