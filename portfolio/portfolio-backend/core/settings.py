@@ -1,6 +1,6 @@
-"""
-Django settings for portfolio_backend project.
-"""
+# """
+# Django settings for portfolio_backend project.
+# """
 
 from pathlib import Path
 import os
@@ -14,7 +14,7 @@ SECRET_KEY = 'django-insecure-change-this-to-a-real-secret-key-in-production'
 DEBUG = True
 
 # TODO: Replace with your actual domain in production
-ALLOWED_HOSTS = ['localhost', '127.0.0.1', '0.0.0.0']
+ALLOWED_HOSTS = ['*']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -39,9 +39,10 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    "whitenoise.middleware.WhiteNoiseMiddleware",
 ]
 
-ROOT_URLCONF = 'portfolio_backend.urls'
+ROOT_URLCONF = 'core.urls'
 
 TEMPLATES = [
     {
@@ -59,7 +60,7 @@ TEMPLATES = [
     },
 ]
 
-WSGI_APPLICATION = 'portfolio_backend.wsgi.application'
+WSGI_APPLICATION = 'core.wsgi.application'
 
 # Database — SQLite for development
 # TODO: Switch to PostgreSQL in production
@@ -84,6 +85,7 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
 
 # ─── CORS ───────────────────────────────────────────────────────────────────
 # Allow React dev server
@@ -92,6 +94,7 @@ CORS_ALLOWED_ORIGINS = [
     "http://127.0.0.1:5173",
     # TODO: Add your production frontend URL here
 ]
+
 CORS_ALLOW_CREDENTIALS = True
 
 # ─── Django REST Framework ───────────────────────────────────────────────────

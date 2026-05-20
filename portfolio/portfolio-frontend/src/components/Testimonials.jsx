@@ -67,7 +67,7 @@ export default function Testimonials() {
           className="relative glass-card rounded-2xl border border-border p-8 md:p-10 overflow-hidden"
         >
           {/* Decorative quote icon */}
-          <Quote size={64} className="absolute top-6 right-6 text-accent-cyan/8" />
+          {/* <Quote size={64} className="absolute top-6 right-6 text-accent-cyan/8" /> */}
 
           <AnimatePresence mode="wait" custom={direction}>
             <motion.div

@@ -29,9 +29,9 @@ const skillCategories = [
       { name: 'Python', icon: DEVICON('python') },
       { name: 'Django', icon: DEVICON('django') },
       { name: 'REST API', icon: null },
-      { name: 'PostgreSQL', icon: DEVICON('postgresql') },
+      
       { name: 'SQLite', icon: DEVICON('sqlite') },
-      { name: 'Node.js', icon: DEVICON('nodejs') },
+     
     ],
   },
   {
@@ -44,8 +44,7 @@ const skillCategories = [
       { name: 'GitHub', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg' },
       { name: 'Vite', icon: 'https://vitejs.dev/logo.svg' },
       { name: 'VS Code', icon: DEVICON('vscode') },
-      { name: 'Figma', icon: DEVICON('figma') },
-      { name: 'Linux', icon: DEVICON('linux') },
+      
     ],
   },
 ]
