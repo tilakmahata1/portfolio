@@ -1,31 +1,46 @@
+
 import axios from 'axios'
 
-// Base API instance
+// Django backend hosted on Render
 const api = axios.create({
-  baseURL: '/api',   // proxied to Django via vite.config.js
+  baseURL: 'https://backend-portfolios.onrender.com/api',
   headers: {
     'Content-Type': 'application/json',
   },
-  timeout: 10000,
+  timeout: 20000,
 })
 
 /**
- * Fetch all projects from the Django backend.
- * @returns {Promise<Array>}
+ * Fetch all projects from Django.
  */
 export async function fetchProjects() {
-  const response = await api.get('/projects/')
-  return response.data
+  try {
+    const response = await api.get('/projects/')
+    return response.data
+  } catch (error) {
+    console.error('Error fetching projects:', error)
+    throw error
+  }
 }
 
 /**
- * Submit the contact form.
- * @param {{ name: string, email: string, subject: string, message: string }} formData
- * @returns {Promise<{ success: boolean, message: string }>}
+ * Submit contact form.
  */
 export async function submitContact(formData) {
-  const response = await api.post('/contact/', formData)
-  return response.data
+  try {
+    const response = await api.post('/contact/', formData)
+    return response.data
+  } catch (error) {
+    console.error(
+      'Contact form error:',
+      error.response?.data || error.message
+    )
+
+    throw new Error(
+      error.response?.data?.message ||
+      'Unable to send your message. Please try again.'
+    )
+  }
 }
 
 export default api
