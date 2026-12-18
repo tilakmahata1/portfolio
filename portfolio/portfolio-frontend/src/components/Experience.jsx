@@ -11,8 +11,8 @@ const timeline = [
     bgColor: 'bg-accent-cyan/10',
     borderColor: 'border-accent-cyan/30',
     title: 'Bachelor of Computer Applications (BCA)',
-    org: 'Your University / College', // TODO: Replace with your institution
-    period: '2020 – 2024',            // TODO: Replace with actual years
+    org: 'Manipal University of Jaipur', // TODO: Replace with your institution
+    period: '2023 – 2026',            // TODO: Replace with actual years
     description:
       'Studied core computer science fundamentals including data structures, algorithms, databases, networking, and software engineering. Graduated with a strong academic record.', // TODO: Update
   },
@@ -23,7 +23,7 @@ const timeline = [
     bgColor: 'bg-accent-blue/10',
     borderColor: 'border-accent-blue/30',
     title: 'Full Stack Development Program',
-    org: 'Your Institute / Bootcamp', // TODO: Replace
+    org: 'Dursikshya Education Network', // TODO: Replace
     period: '2023',
     description:
       'Intensive program covering React.js, Node.js, Django, REST APIs, databases (PostgreSQL, SQLite), Git, and deployment. Built several real-world projects throughout the course.', // TODO: Update
@@ -35,7 +35,7 @@ const timeline = [
     bgColor: 'bg-accent-violet/10',
     borderColor: 'border-accent-violet/30',
     title: 'Web Designing Program',
-    org: 'Your Institute / Bootcamp', // TODO: Replace
+    org: 'IT Training Nepal', // TODO: Replace
     period: '2022',
     description:
       'Focused on UI/UX principles, responsive design, Tailwind CSS, Figma, and visual hierarchy. Developed a strong aesthetic sense for creating user-friendly web interfaces.', // TODO: Update

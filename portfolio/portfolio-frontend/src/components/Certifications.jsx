@@ -6,14 +6,14 @@ import { Award, ExternalLink } from 'lucide-react'
 const certifications = [
   {
     title: 'Full Stack Web Development',
-    issuer: 'Your Institute / Platform', // TODO: Replace
+    issuer: 'Dursikshya Education Network / Platform', // TODO: Replace
     date: '2023',
     credentialUrl: '#', // TODO: Replace with actual credential URL
     badge: '🎓',
   },
   {
     title: 'Web Designing Certificate',
-    issuer: 'Your Institute / Platform', // TODO: Replace
+    issuer: 'IT Training Nepal / Platform', // TODO: Replace
     date: '2022',
     credentialUrl: '#',
     badge: '🎨',
